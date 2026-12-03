@@ -1,85 +1,119 @@
-Hi 👋 My name is Gabriel  
-=======================
+<div align="center">
 
-🚀 Full Stack Developer | Computer Science Student  
---------------------------------------------------
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,60:0e4f66,100:0891b2&height=210&section=header&text=Gabriel%20Araujo&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Engineer%20%E2%80%A2%20Systems%2C%20Agents%20%26%20Modern%20Web&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Gabriel Araujo — Full Stack & AI Engineer" />
 
-![coding](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
-
-## 🔥 About Me
-
-I am a **Full Stack Developer in constant evolution**, currently pursuing a degree in **Computer Science**, focused on building **scalable, maintainable, and modern web applications**.
-
-I already work with **real-world technologies used in the market** and have hands-on experience across the **full development cycle** — from UI design to backend logic.
-
-What sets me apart:
-- Strong **learning speed**
-- High level of **commitment and ownership**
-- Clear focus on **code quality, usability, and performance**
-- Ability to adapt quickly to new stacks and teams
-
-I am actively looking for my **first professional opportunity** where I can **deliver value from day one**, grow fast, and contribute to ambitious products.
-
-If you need someone **hungry to learn, easy to work with, and serious about results**, let’s talk.
-
----
-
-## 🎯 Core Focus
-
-- Full Stack Web Development
-- Modern Front-end Frameworks
-- Scalable Back-end Architectures
-- Clean Code & Best Practices
-- UI/UX collaboration with Figma
-
----
-
-## 🌍 Location & Contact
-
-- 🌍 São Paulo, Brazil  
-- ✉️ **Email:** [gabrielalves6p@gmail.com](mailto:gabrielalves6p@gmail.com)  
-- 🧠 **Currently learning:** Java, JavaScript, React  
-
----
-
-## 🧩 Tech Stack
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" />
+<!-- Contact & Social Strip -->
+<p>
+  <a href="https://www.linkedin.com/in/gabriel-augusto-alves-de-araujo-98b89b23a/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
+  <a href="mailto:gabrielalves6p@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email" /></a>
+  <a href="https://x.com/gabitus_"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-0f172a?style=for-the-badge&logo=x&logoColor=22d3ee" alt="X" /></a>
+  <a href="https://dev.to/gabitos"><img src="https://img.shields.io/badge/Dev.to-0f172a?style=for-the-badge&logo=devdotto&logoColor=22d3ee" alt="Dev.to" /></a>
+  <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo%2C%20BR-0891b2?style=for-the-badge&logo=googlemaps&logoColor=ffffff" alt="São Paulo, Brazil" />
 </p>
 
----
-
-## 🌐 Professional Presence
-
-<p align="left">
-  <a href="https://www.github.com/GabrielAraujodev"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" /></a>
-  <a href="https://www.linkedin.com/in/gabriel-augusto-alves-de-araujo-98b89b23a/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" /></a>
-  <a href="https://www.twitter.com/gabitus_"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" /></a>
-  <a href="https://www.dev.to/gabitos"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" /></a>
-</p>
+</div>
 
 ---
 
-## 📊 GitHub Activity & Metrics
+## About Me
+
+I'm a **Full Stack & AI Engineer** and **Computer Science** student based in São Paulo, Brazil, building intelligent software across the entire stack — from **multi-agent AI systems** and **native developer tools** to **high-craft web applications**.
+
+I care deeply about **clean architecture, product velocity, and interfaces that feel effortless to use**.
+
+- **AI Engineering & Agentic Systems** — Designing LLM pipelines, multi-agent workflows, MCP integrations, and production automations (Gemini, Claude, Codex).
+- **Full-Stack Architecture** — Shipping maintainable end-to-end applications with TypeScript, Node.js, Python, and Java.
+- **High-Craft Frontend & Motion** — Crafting responsive, accessible interfaces (WCAG 2.2 AAA) with React, Next.js, Angular, and GSAP.
+- **Systems & Developer Tooling** — Building native C++20 and Python utilities that streamline complex multi-stack workflows.
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GabrielAraujodev/synaptic">synaptic</a></h3>
+      <p>AI agents, reusable skills, and multi-agent workflows built for OpenCode, Claude, Gemini, and Codex.</p>
+      <p><code>JavaScript</code> <code>AI Agents</code> <code>Workflows</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GabrielAraujodev/devhub">devhub</a></h3>
+      <p>Native C++20 control center for developers to manage and launch local multi-stack repositories (C++, Rust, Python, Go, TypeScript).</p>
+      <p><code>C++20</code> <code>Native Desktop</code> <code>DevTools</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GabrielAraujodev/gerador_de_ebook">gerador_de_ebook</a></h3>
+      <p><strong>Ebook Generator Pro</strong> — Automated digital book creation powered by Google Gemini &amp; AI image generation, exporting structured PDF and EPUB.</p>
+      <p><code>Python</code> <code>Google Gemini</code> <code>AI Pipeline</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GabrielAraujodev/lp-gustavo-brasil">lp-gustavo-brasil</a></h3>
+      <p>High-authority landing page engineered for 100/100 UX score, WCAG 2.2 AAA accessibility, and GSAP 3 motion choreography.</p>
+      <p><code>HTML5</code> <code>GSAP 3</code> <code>WCAG 2.2 AAA</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GabrielAraujodev/agent-rh-mvp">agent-rh-mvp</a></h3>
+      <p>AI-powered HR assistant MVP designed to streamline candidate workflows and operational automation.</p>
+      <p><code>TypeScript</code> <code>AI Agent</code> <code>Full Stack</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GabrielAraujodev/axel-crm">axel-crm</a></h3>
+      <p>Customer relationship management system built with Java and clean object-oriented architecture.</p>
+      <p><code>Java</code> <code>Backend</code> <code>CRM</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=ED8B00) ![C++](https://img.shields.io/badge/C%2B%2B20-0f172a?style=flat-square&logo=cplusplus&logoColor=00599C) ![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css&logoColor=1572B6) |
+| **AI & Agents** | ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0f172a?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![Claude](https://img.shields.io/badge/Claude-0f172a?style=flat-square&logo=anthropic&logoColor=D97757) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-0f172a?style=flat-square&logo=probot&logoColor=22d3ee) ![MCP](https://img.shields.io/badge/MCP-0f172a?style=flat-square&logo=modelcontextprotocol&logoColor=22d3ee) |
+| **Frontend & UI** | ![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=ffffff) ![Angular](https://img.shields.io/badge/Angular-0f172a?style=flat-square&logo=angular&logoColor=DD0031) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Sass](https://img.shields.io/badge/Sass-0f172a?style=flat-square&logo=sass&logoColor=CC6699) ![GSAP](https://img.shields.io/badge/GSAP-0f172a?style=flat-square&logo=greensock&logoColor=88CE02) ![Figma](https://img.shields.io/badge/Figma-0f172a?style=flat-square&logo=figma&logoColor=F24E1E) |
+| **Backend & Tooling** | ![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=339933) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1) ![Supabase](https://img.shields.io/badge/Supabase-0f172a?style=flat-square&logo=supabase&logoColor=3FCF8E) ![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=F05032) ![Linux](https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=FCC624) |
+
+---
+
+## GitHub Activity & Metrics
+
+<div align="center">
 
 <a href="https://github.com/GabrielAraujodev">
-  <img src="https://github-readme-stats.vercel.app/api?username=GabrielAraujodev&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GabrielAraujodev&theme=tokyonight" width="96%" alt="Gabriel Araujo GitHub Profile Summary" />
 </a>
 
+<br />
+
 <a href="https://github.com/GabrielAraujodev">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielAraujodev&langs_count=10&title_color=0891b2&text_color=ffffff&bg_color=1c1917&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GabrielAraujodev&theme=tokyonight" height="175" alt="GitHub Stats" />
 </a>
+<a href="https://github.com/GabrielAraujodev">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GabrielAraujodev&theme=tokyonight" height="175" alt="Top Languages" />
+</a>
+
+<br />
+
+<a href="https://github.com/GabrielAraujodev">
+  <img src="https://streak-stats.demolab.com/?user=GabrielAraujodev&theme=tokyonight&hide_border=true&background=0f172a&ring=0891b2&fire=22d3ee&currStreakLabel=22d3ee" alt="GitHub Streak" />
+</a>
+
+</div>
 
 ---
 
-🚀 **Open to opportunities | Ready to build | Focused on growth**
+<div align="center">
+
+**Open to ambitious engineering opportunities, AI product builds, and technical collaborations.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,40:0e4f66,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+
+</div>
