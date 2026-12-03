@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,60:0e4f66,100:0891b2&height=210&section=header&text=Gabriel%20Araujo&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Engineer%20%E2%80%A2%20Systems%2C%20Agents%20%26%20Modern%20Web&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Gabriel Araujo — Full Stack & AI Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,60:0e4f66,100:0891b2&height=210&section=header&text=Gabriel%20Araujo&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26amp%3B%20AI%20Engineer%20%E2%80%A2%20Systems%2C%20Agents%20%26amp%3B%20Modern%20Web&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Gabriel Araujo — Full Stack & AI Engineer" />
 
 <!-- Contact & Social Strip -->
 <p>
